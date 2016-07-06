@@ -36,7 +36,7 @@ If you want to put the files someplace else you will need to modify Mathematica'
 
 * If you are experienced with Mathematica: 
 
-  Edit your init.m file to add the name of the directory which contains the `NC` folder to the Mathematica variable $Path.
+  Edit your init.m file to add the name of the directory which contains the `NC` folder to the Mathematica variable `$Path`.
 
 * Or 
 
