@@ -1,20 +1,49 @@
-# Things you can do with NCAlgebra
+# Things you can do with NCAlgebra and NCGB
 
-## Noncommutative Inequalities
+## NCAlgebra
+
+### Noncommutative Inequalities
 
 Is a given noncommutative function *convex*? You type in a function of noncommutative variables; the command `NCConvexityRegion[Function, ListOfVariables]` tells you where the (symbolic) `Function` is *convex* in the Variables. This corresponds to papers of *Camino, Helton and Skelton*.
 
-## Linear Systems and Control
+### Linear Systems and Control
 
 `NCAlgebra` integrates with *Mathematica*'s control toolbox (version 8.0 and above) to work on noncommutative block systems, just as a human would do...
 
 Look for NCControl.nb in the `NC/DEMOS` subdirectory.
 
-## Semidefinite Programming
+### Semidefinite Programming
 
 `NCAlgebra` now comes with a numerical solver that can compute the solution to semidefinite programs, aka linear matrix inequalities.
 
 Look for demos in the `NC/NCSDP/DEMOS` subdirectory.
 
-You can find examples of systems and control linear matrix inequalities problems being manipulated and numerically solved by NCAlgebra on the UCSD course webpage.
+You can also find examples of systems and control linear matrix inequalities problems being manipulated and numerically solved by NCAlgebra on the UCSD course webpage.
+
 Look for the .nb files, starting with the file sat5.nb at Lecture 8.
+
+## NCGB
+
+Computes NonCommutative Groebner Bases and has extensive sorting and display features as well as algorithms for automatically discarding "redundant" polynomials, as well as "kludgy" methods for suggesting changes of variables (which work better than one would expect).
+
+`NCGB` runs in conjunction with NCAlgebra. A very brief TEMPLATE/DEMO is given here. The whole story appears in the rather long NC DOCUMENT obtainable as PDF
+
+### Simples Demos
+
+(You NEED Mma too view all but (1a)):
+
+(1a) The output of NCProcess
+(1b) The input of NCProcess  load NCGB.m to run
+(2) Demo of NCMakeGB load NCGB.m to run or Postscript format (Aug 1998).
+
+### Groups
+
+You can compute a complete list of rewrite rules for Groups using NCGB. See demos below.
+
+## NCGBX
+
+NCGB is a 100% Mathematica version of NC Groebner Basis Algorithm and does not require C/C++ code compilation
+
+Look for demos in the NC/NCPoly/DEMOS subdirectory of the most current distributions.
+
+**IMPORTANT:** Do not load NCGB and NCGBX simultaneously.
