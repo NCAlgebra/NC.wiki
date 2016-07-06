@@ -46,6 +46,8 @@ the Mathematica's `$Path` variable. Navigate to the directory `DEMOS` inside the
 
 ## Working with `NCAlgebra`
 
+Follow the links for more details on working with `NCAlgebra`:
+
 1. [[Running NCAlgebra|running]]
 2. [[Testing your installation|testing]]
 
