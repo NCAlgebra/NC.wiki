@@ -8,61 +8,46 @@ Earlier versions can be downloaded from:
 
 www.math.ucsd.edu/~ncalg
 
-## Downloading
+## Downloading a release
 
-You can download
+You can download the latest release at:
 
+https://github.com/mcdeoliveira/NC/releases
 
-We provide the files NCAlgebra.zip and a NCAlgebra.tgz, which contain
-the exact same files in different compact formats. PC and Mac people
-might prefer to download the NCAlgebra.zip file, while Unix people may
-like the NCAlgebra.tgz file better. Unpacking any of these files will
-create a directory 'NC' which contains all the files necessary to run
+Unpacking a release zipped file will create a directory `NC` which contains all the files necessary to run
 NCAlgebra.
 
-* If you downloaded the NCAlgebra.zip file:
+**IMPORTANT:** Avoid directory names with spaces or other symbols.
 
-Use your favorite zip utility to unpack the file NCAlgebra.zip in your
-favorite location.
+## Working with git
 
-* If you downloaded the NCAlgebra.tgz file:
+Alternatively you can use git to clone the directory:
 
-You can uncompress the file using your favorite zip utility or using
-the command line:
+    git clone https://github.com/mcdeoliveira/NC
 
-tar xvzf NCAlgebra.tgz
-
-If your tar version does not support zip files you may have to do it
-in two steps:
-
-gunzip NCAlgebra.tgz
-tar xvf NCAlgebra.tar
-
+Cloning allows you to easily upgrade and switch between the various available releases.
 
 ## Installation
 
-Our Non Commutative Algebra Packages run under Mathematica© and give it the capability of manipulating noncommuting algebraic expressions. NCGB Computes Non Commutative Groebner Bases and has extensive sorting and display features as well as algorithms for automatically discarding "redundant" polynomials...
+Once you download or clone `NCAlgebra`, all that is needed for NCAlgebra to run is that its top directory, the
+`NC` directory, be on Mathematica's search path. If you are on a unix flavored machine (Solaris, Linux, Mac OSX) then unpacking or cloning in your home directory (~) is all you need to do. You may want to try to run NCAlgebra as explained in the next section to see if that works.
 
-All that is needed for NCAlgebra to run is that its top directory, the
-'NC' directory, be on Mathematica's search path. If you are on a unix
-flavored machine (Solaris, Linux, Mac OSX) then unpacking in your home
-directory (~) is all you need to do. You may want to try to run
-NCAlgebra as explained in the next section to see if that works.
-
-If you want to put the files someplace else, all you need to do is to
-modify Mathematica's search path. You can do this in one of two ways:
+If you want to put the files someplace else you will need to modify Mathematica's search path. You can do this in one of two ways:
 
 * If you are experienced with Mathematica: 
 
 Edit your init.m file to add the name of the directory which contains
-the 'NC' folder to the Mathematica variable $Path.
+the `NC` folder to the Mathematica variable $Path.
 
 * Or 
 
-You can use our InstallNCAlgebra.nb notebook to automagically set up
-the Mathematica's $Path variable. Open this notebook and follow the
-directions which are found there.
+You can use our `InstallNCAlgebra.nb` notebook to automagically set up
+the Mathematica's `$Path` variable. Navigate to the directory `DEMOS` inside the `NC` directory, open this notebook and follow the directions which are found there.
 
+## Working with `NCAlgebra`
+
+1. [Running NCAlgebra]
+2. [Testing your installation]
 
 ## Running NCAlgebra
 
