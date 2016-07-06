@@ -47,7 +47,7 @@ If you want to put the files someplace else you will need to modify Mathematica'
 Follow the links for more details on working with `NCAlgebra`:
 
 1. [[Running NCAlgebra|Running]]
-2. [[Things you can do with `NCAlgebra`|Things]]
+2. [[Things you can do with NCAlgebra|Things]]
 
 ## Reporting Bugs
 
