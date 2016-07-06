@@ -36,31 +36,24 @@ If you want to put the files someplace else you will need to modify Mathematica'
 
 * If you are experienced with Mathematica: 
 
-Edit your init.m file to add the name of the directory which contains
-the `NC` folder to the Mathematica variable $Path.
+  Edit your init.m file to add the name of the directory which contains the `NC` folder to the Mathematica variable $Path.
 
 * Or 
 
-You can use our `InstallNCAlgebra.nb` notebook to automagically set up
-the Mathematica's `$Path` variable. Navigate to the directory `DEMOS` inside the `NC` directory, open this notebook and follow the directions which are found there.
+  You can use our `InstallNCAlgebra.nb` notebook to automagically set up the Mathematica's `$Path` variable. Navigate to the directory `DEMOS` inside the `NC` directory, open this notebook and follow the directions which are found there.
 
 ## Working with `NCAlgebra`
 
 Follow the links for more details on working with `NCAlgebra`:
 
-1. [[Running NCAlgebra|running]]
-2. [[Testing your installation|testing]]
+1. [[Running NCAlgebra|Running]]
+2. [[Things you can do with `NCAlgebra`|Things]]
 
+## Reporting Bugs
 
+Please report any bug or your extraordinarily pleasant experience with `NCAlgebra` by email:
 
-
-Reporting Bugs
---------- ----
-
-Please report any bug or your extraordinarily pleasant experience with
-NCAlgebra by email
-
-  ncalg@math.ucsd.edu
+    ncalg@math.ucsd.edu
 
 Thanks,
 
