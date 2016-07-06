@@ -1,8 +1,8 @@
 # NCAlgebra
 
-`NCAlgebra` or Non Commutative Algebra Packages run under Mathematica© and give it the capability of manipulating noncommuting algebraic expressions.
+`NCAlgebra` or Non Commutative Algebra Packages run under *Mathematica*© and give it the capability of manipulating noncommuting algebraic expressions.
 
-`NCGB` computes Non Commutative Groebner Bases and has extensive sorting and display features as well as algorithms for automatically discarding "redundant" polynomials.
+`NCGB` computes Non Commutative Groebner Bases and has extensive sorting and display features as well as algorithms for automatically discarding *redundant* polynomials.
 
 Earlier versions can be downloaded from:
 
