@@ -42,7 +42,7 @@ If you want to put the files someplace else you will need to modify Mathematica'
 
   Edit the main *Mathematica* init.m file (not the one inside the `NC` directory) to add the name of the directory which contains the `NC` folder to the Mathematica variable `$Path`, as in:
 
-    AppendTo[$Path,"/Users/mauricio/"];
+        AppendTo[$Path,"/Users/mauricio/"];
 
 # Working with `NCAlgebra` and `NCGB`
 
