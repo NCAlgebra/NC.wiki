@@ -1,5 +1,7 @@
 # Things you can do with NCAlgebra and NCGB
 
+In this page you will find some things that you can do with `NCAlgebra` and `NCGB`.
+
 ## NCAlgebra
 
 ### Noncommutative Inequalities
@@ -24,26 +26,18 @@ Look for the .nb files, starting with the file sat5.nb at Lecture 8.
 
 ## NCGB
 
-Computes NonCommutative Groebner Bases and has extensive sorting and display features as well as algorithms for automatically discarding "redundant" polynomials, as well as "kludgy" methods for suggesting changes of variables (which work better than one would expect).
+Computes NonCommutative Groebner Bases and has extensive sorting and display features as well as algorithms for automatically discarding *redundant* polynomials, as well as *kludgy* methods for suggesting changes of variables (which work better than one would expect).
 
-`NCGB` runs in conjunction with NCAlgebra. A very brief TEMPLATE/DEMO is given here. The whole story appears in the rather long NC DOCUMENT obtainable as PDF
-
-### Simples Demos
-
-(You NEED Mma too view all but (1a)):
-
-(1a) The output of NCProcess
-(1b) The input of NCProcess  load NCGB.m to run
-(2) Demo of NCMakeGB load NCGB.m to run or Postscript format (Aug 1998).
+`NCGB` runs in conjunction with `NCAlgebra`.
 
 ### Groups
 
-You can compute a complete list of rewrite rules for Groups using NCGB. See demos below.
+You can compute a complete list of rewrite rules for Groups using NCGB. See demos at http://math.ucsd.edu/~ncalg.
 
 ## NCGBX
 
-NCGB is a 100% Mathematica version of NC Groebner Basis Algorithm and does not require C/C++ code compilation
+`NCGBX` is a 100% Mathematica version of our NC Groebner Basis Algorithm and does not require C/C++ code compilation
 
-Look for demos in the NC/NCPoly/DEMOS subdirectory of the most current distributions.
+Look for demos in the `NC/NCPoly/DEMOS` subdirectory of the most current distributions.
 
 **IMPORTANT:** Do not load NCGB and NCGBX simultaneously.
