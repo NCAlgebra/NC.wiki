@@ -19,7 +19,7 @@ NCAlgebra.
 
 **IMPORTANT:** Avoid directory names with spaces or other symbols.
 
-## Working with git
+## Clonning with `git`
 
 Alternatively you can use git to clone the directory:
 
@@ -42,7 +42,7 @@ If you want to put the files someplace else you will need to modify Mathematica'
 
   You can use our `InstallNCAlgebra.nb` notebook to automagically set up the Mathematica's `$Path` variable. Navigate to the directory `DEMOS` inside the `NC` directory, open this notebook and follow the directions which are found there.
 
-## Working with `NCAlgebra`
+# Working with `NCAlgebra` and `NCGB`
 
 Follow the links for more details on working with `NCAlgebra`:
 
@@ -50,7 +50,7 @@ Follow the links for more details on working with `NCAlgebra`:
 2. [[Most Basic Commands|Basic]]
 3. [[Things you can do with NCAlgebra|Things]]
 
-## Reporting Bugs
+# Reporting Bugs
 
 Please report any bug or your extraordinarily pleasant experience with `NCAlgebra` by email:
 
