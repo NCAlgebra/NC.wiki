@@ -19,7 +19,7 @@ NCAlgebra.
 
 **IMPORTANT:** Avoid directory names with spaces or other symbols.
 
-## Clonning with `git`
+## Cloning with `git`
 
 Alternatively you can use git to clone the directory:
 
