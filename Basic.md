@@ -20,20 +20,23 @@ We consider non-commutative lower case variables in the following examples:
     In[5]:= A**b-b**A
     Out[5]= 0
 
-`CommuteEverything` makes all symbols in a given expression behave as commutative:
+`CommuteEverything` temporarily makes all noncommutative symbols in a given expression to behave as commutative:
 
     In[6]:= CommuteEverything[a**b-b**a]
     Out[6]= 0
+    In[[7]:= EndCommuteEverything[]
+
+`EndCommuteEverything` restores the original noncommutative behavior.
 
 `SetNonCommutative` makes symbols behave as noncommutative:
 
-    In[7]:= SetNonCommutative[A,B]
-    In[8]:= A**B-B**A
-    Out[8]= A**B-B**A
-    In[9]:= SetNonCommutative[A];
-    In[10]:=SetCommutative[B];
+    In[8]:= SetNonCommutative[A,B]
+    In[9]:= A**B-B**A
+    Out[9]= A**B-B**A
+    In[10]:= SetNonCommutative[A];
+    In[11]:=SetCommutative[B];
     In[11]:= A**B-B**A
-    Out[11]= 0
+    Out[12]= 0
     
 `SNC`  is an alias for `SetNonCommutative`. So, `SNC` can be typed rather than the longer `SetNonCommutative`.
 
