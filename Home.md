@@ -4,10 +4,6 @@
 
 `NCGB` computes Non Commutative Groebner Bases and has extensive sorting and display features as well as algorithms for automatically discarding *redundant* polynomials.
 
-Earlier versions can be downloaded from:
-
-www.math.ucsd.edu/~ncalg
-
 ## Downloading
 
 You can download NCAlgebra in one of the following ways.
@@ -62,7 +58,7 @@ If you want to put the files someplace else you will need to modify Mathematica'
 
         AppendTo[$Path,"/Users/YourName/"];
 
-# Working with `NCAlgebra` and `NCGB`
+# Working with NCAlgebra and NCGB
 
 Follow the links for more details on working with `NCAlgebra`:
 
