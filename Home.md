@@ -8,24 +8,42 @@ Earlier versions can be downloaded from:
 
 www.math.ucsd.edu/~ncalg
 
-## Downloading a release
+## Downloading
 
-You can download the latest release at:
+You can download NCAlgebra in one of the following ways.
 
-https://github.com/mcdeoliveira/NC/releases
+### Clone
 
-Unpacking a release zipped file will create a directory `NC` which contains all the files necessary to run
-NCAlgebra.
-
-**IMPORTANT:** Avoid directory names with spaces or other symbols.
-
-## Cloning with `git`
-
-Alternatively you can use git to clone the directory:
+You can clone the repository using git:
 
     git clone https://github.com/NCAlgebra/NC
 
-Cloning allows you to easily upgrade and switch between the various available releases.
+This will create a directory `NC` which contains all files neeeded to
+run NCAlgebra in any platform.
+
+Cloning allows you to easily upgrade and switch between the various
+available releases. If you want to try the latest *experimental*
+version switch to branch *devel* using:
+
+    git checkout devel
+
+### Download
+
+After you downloaded a zip file from github use your favorite zip
+utility to unpack the file `NC-master.zip` or `NC-devel.zip` on your
+favorite location.
+
+**IMPORTANT:** Rename the top directory `NC`!
+
+### Releases
+
+Releases are stable snapshots that you can find at
+
+https://github.com/NCAlgebra/NC/releases
+
+Earlier releases can be downloaded from:
+
+www.math.ucsd.edu/~ncalg
 
 ## Installation
 
