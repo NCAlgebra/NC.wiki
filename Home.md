@@ -23,14 +23,14 @@ NCAlgebra.
 
 Alternatively you can use git to clone the directory:
 
-    git clone https://github.com/mcdeoliveira/NC
+    git clone https://github.com/NCAlgebra/NC
 
 Cloning allows you to easily upgrade and switch between the various available releases.
 
 ## Installation
 
 Once you download or clone `NCAlgebra`, all that is needed for NCAlgebra to run is that its top directory, the
-`NC` directory, be on Mathematica's search path. If you are on a unix flavored machine (Solaris, Linux, Mac OSX) then unpacking or cloning in your home directory (~) is all you need to do. You may want to try to run NCAlgebra as explained in the next section to see if that works.
+`NC` directory, be on Mathematica's search path. If you are on a unix flavored machine (Solaris, Linux, Mac OSX) then unpacking or cloning in your home directory (`~`) is all you need to do. You may want to try to run NCAlgebra as explained in the next section to see if that works.
 
 If you want to put the files someplace else you will need to modify Mathematica's search path. You can do this in one of two ways:
 
@@ -42,7 +42,7 @@ If you want to put the files someplace else you will need to modify Mathematica'
 
   Edit the main *Mathematica* init.m file (not the one inside the `NC` directory) to add the name of the directory which contains the `NC` folder to the Mathematica variable `$Path`, as in:
 
-        AppendTo[$Path,"/Users/mauricio/"];
+        AppendTo[$Path,"/Users/YourName/"];
 
 # Working with `NCAlgebra` and `NCGB`
 
