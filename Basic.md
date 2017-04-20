@@ -1,10 +1,10 @@
-# Most Basic Commands {#MostBasicCommands}
+# Most Basic Commands
 
 This chapter provides a gentle introduction to some of the commands
 available in `NCAlgebra`. 
 
 If you want a living version of this chapter just run the notebook
-`NC/DEMOS/1_MostBasicCommands.nb`.
+[NC/DEMOS/1_MostBasicCommands.nb](https://github.com/NCAlgebra/NC/tree/master/DEMOS).
 
 Before you can use `NCAlgebra` you first load it with the following
 commands:
@@ -168,8 +168,8 @@ results in
 
     c+tp[a]**tp[b]
 
-USe [NCMakeRuleSymmetric](#NCMakeRuleSymmetric) and
-[NCMakeRuleSelfAdjoint](#NCMakeRuleSelfAdjoint) to automatically
+Use `NCMakeRuleSymmetric` and
+`NCMakeRuleSelfAdjoint` to automatically
 create symmetric and self adjoint versions of your rules:
 
 	NCReplaceAll[tp[b**a]+b**a, NCMakeRuleSymmetric[b**a -> c]]
@@ -200,7 +200,7 @@ Beside `NCReplaceAll` and `NCReplaceRepeated` we offer `NCReplace` and
 (`/.`), `ReplaceRepeated` (`//.`), `Replace` and `ReplaceList`. Note
 that one rarely uses `NCReplace` and `NCReplaceList`. 	
 
-See the Section [Advanced Rules and Replacement](#AdvancedReplace) for
+See the Section [Advanced Rules and Replacement](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#AdvancedReplace) for
 a deeper discussion on some issues involved with rules and
 replacements in `NCAlgebra`.
 
@@ -261,7 +261,7 @@ Alternatively one could use
 	NCCollectSymmetric[tp[x]**a**x+tp[x]**b**x+z,{x}]
 	
 to obtain the same result. A similar command,
-[NCCollectSelfAdjoint](#NCCollectSelfAdjoint), works with self-adjoint
+[NCCollectSelfAdjoint](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#NCCollectSelfAdjoint), works with self-adjoint
 variables.
 
 There is also a stronger version of collect called `NCStrongCollect`.
@@ -341,9 +341,9 @@ returns `0`.
 The above commands are based on special packages for efficiently
 storing and calcuating with nc polynomials. Those packages are
 
-* [`NCPoly`](#PackageNCPoly): which handles polynomials with
+* [`NCPoly`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#PackageNCPoly): which handles polynomials with
   noncommutative coefficients, and
-* [`NCPolynomial`](#PackageNCPolynomial): which handles polynomials
+* [`NCPolynomial`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#PackageNCPolynomial): which handles polynomials
   with noncommutative coefficients.
 
 For example:
@@ -362,11 +362,11 @@ $a$, $b$, $c$, and $d$, are the *nc coefficients*. Of course
 is a polynomial with nc coefficients if one considers only $x$ as the
 variable of interest.
 
-In order to take full advantage of [`NCPoly`](#PackageNCPoly) and
-[`NCPolynomial`](#PackageNCPolynomial) one would need to *convert* an
+In order to take full advantage of [`NCPoly`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#PackageNCPoly) and
+[`NCPolynomial`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#PackageNCPolynomial) one would need to *convert* an
 expression into those special formats. See
-[NCPolyInterface](#PackageNCPolyInterface), [NCPoly](#PackageNCPoly),
-and [NCPolynomial](#PackageNCPolynomial) for details.
+[NCPolyInterface](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#PackageNCPolyInterface), [NCPoly](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#PackageNCPoly),
+and [NCPolynomial](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#PackageNCPolynomial) for details.
 
 ## Rationals and Simplification
 
@@ -406,18 +406,18 @@ rationals. For example, one can verify that
 `NCAlgebra` has a number of packages that can be used to manipulate
 rational nc expressions. The packages:
 
-* [`NCGBX`](#PackageNCGBX) perform calculations with nc rationals
+* [`NCGBX`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#PackageNCGBX) perform calculations with nc rationals
   using Gröbner basis, and
-* [`NCRational`](#PackageNCRational) creates state-space
+* [`NCRational`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#PackageNCRational) creates state-space
   representations of nc rationals. This package is still experimental.
 
 ## Calculus
 
-The package [`NCDiff`](#PackageNCDiff) provide functions for
+The package [`NCDiff`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#PackageNCDiff) provide functions for
 calculating derivatives and integrals of nc polynomials and nc
 rationals.
 
-The main command is [`NCDirectionalD`](#NCDirectionalD) which
+The main command is [`NCDirectionalD`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#NCDirectionalD) which
 calculates directional derivatives in one or many variables. For
 example, if:
 
@@ -483,7 +483,7 @@ returns the nc gradient list
     {a**x**b + b**x**a + c**y**d, d**x**c}
 
 **Version 5:** introduces experimental support for integration of nc
-polynomials. See [`NCIntegrate`](#NCIntegrate).
+polynomials. See [`NCIntegrate`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#NCIntegrate).
 
 ## Matrices
 
@@ -510,7 +510,7 @@ Mathematica convention for handling vectors is tricky.
   is a row or column vector depends on the context. We advise not to
   use *vectors*.
 
-A useful command is [`NCInverse`](#NCInverse), which is akin to
+A useful command is [`NCInverse`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#NCInverse), which is akin to
 Mathematica's `Inverse` command and produces a block-matrix inverse
 formula[^inv] for an nc matrix. For example
 
@@ -533,7 +533,7 @@ is invertible but for which none of the blocks `a`, `b`, `c`, and `d`
 are invertible. In this case no *correct* formula exists for the
 calculation of the inverse of `m`.
 
-Similarly, one can multiply matrices using [`NCDot`](#NCDot),
+Similarly, one can multiply matrices using [`NCDot`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#NCDot),
 which is similar to Mathematica's `Dot`. For example
 
 	m1 = {{a, b}, {c, d}}
@@ -568,15 +568,15 @@ compatibility.
 Behind `NCInverse` there are a host of linear algebra algorithms which
 are available in the package:
 
-* [`NCMatrixDecompositions`](#PackageNCMatrixDecompositions):
+* [`NCMatrixDecompositions`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#PackageNCMatrixDecompositions):
 implements versions of the $LU$ Decomposition with partial and
 complete pivoting, as well as $LDL$ Decomposition which are suitable
 for calculations with nc matrices. Those functions are based on the
 templated algorithms from the package
-[`MatrixDecompositions`](#PackageMatrixDecompositions).
+[`MatrixDecompositions`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#PackageMatrixDecompositions).
 
 For instance the function
-[`NCLUDecompositionWithPartialPivoting`](#NCLUDecompositionWithPartialPivoting)
+[`NCLUDecompositionWithPartialPivoting`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#NCLUDecompositionWithPartialPivoting)
 can be used as
 
 	m = {{a, b}, {c, d}}
@@ -651,7 +651,7 @@ The function `NCLUDecompositionWithPartialPivoting` is the one that is
 used by `NCInverse`.
 
 Another factorization algorithm is
-[`NCLUDecompositionWithCompletePivoting`](#NCLUDecompositionWithCompletePivoting),
+[`NCLUDecompositionWithCompletePivoting`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#NCLUDecompositionWithCompletePivoting),
 which can be used to calculate the symbolic rank of nc matrices. For
 example
 
@@ -681,7 +681,7 @@ which should return a zero matrix. As with partial pivoting, the
 permutation matrices $P$ and $Q$ are never constructed. Instead we
 used `Part` (`[[]]`) to permute both columns and rows.
 	
-Finally [`NCLDLDecomposition`](#NCLDLDecomposition) computes the
+Finally [`NCLDLDecomposition`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#NCLDLDecomposition) computes the
 $LDL^T$ decomposition of symmetric symbolic nc matrices. For example
 
 	m = {{a, b}, {b, c}}
@@ -696,7 +696,7 @@ returns `ldl`, which contain the factors, and
 The list `p` encodes left and right permutations, `s` is a list
 specifying the size of the diagonal blocks (entries can be either 1 or
 2). The factors can be obtained using
-[`GetLDUMatrices`](#GetLDUMatrices) as in
+[`GetLDUMatrices`](http://math.ucsd.edu/~ncalg/DOCUMENTATION/index.html#GetLDUMatrices) as in
 
 	{l, d, u} = GetLDUMatrices[ldl, s]
 	
